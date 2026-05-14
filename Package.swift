@@ -17,7 +17,7 @@ let package = Package(
             name: "WT",
             targets: ["AppModule"],
             bundleIdentifier: "com.BDX.WT",
-            teamIdentifier: "822J29CB3M",
+            teamIdentifier: "3Q5MK3AC73",
             displayVersion: "1.0",
             bundleVersion: "1",
             appIcon: .asset("AppIcon"),
